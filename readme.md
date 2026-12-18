@@ -9,6 +9,9 @@
 | 1    | V1.0     | V1.0     | old |
 | 2    | V1.3     | V1.0     | latest |
 
+**New Version Update:**
+Version 1.3 optimizes schematic design; the course code remains the same as in previous versions.
+
 ### 3, product information
 
 - Main Processor IC: ATmega328P
